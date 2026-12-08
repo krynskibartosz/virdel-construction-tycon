@@ -1,0 +1,6 @@
+{
+  "name": "Virdel Construction Tycoon",
+  "description": "Simulation 3D isométrique de gestion d'entreprise de construction en Belgique : chantiers évolutifs, devis, équipes, matériaux, trésorerie et aléas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
